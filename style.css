@@ -440,3 +440,7 @@ article.post h2 {
   background: var(--white);
   box-shadow: 6px 6px 0 var(--pink);
 }
+
+/* long headings (e.g. "Letters of Recommendation") must never push the page sideways on small phones */
+h1, h2, h3 { overflow-wrap: break-word; }
+@media (max-width: 480px) { h2 { font-size: 1.3rem; letter-spacing: 0.03em; } }
